@@ -27,10 +27,6 @@
     vertical-align: top;
 }
 
-.benefits__head {
-    margin-bottom: 32px;
-}
-
 .benefits__list {
     margin: 0;
     padding: 0;
@@ -103,13 +99,16 @@
 
     .benefits__grid {
         grid-template-columns: 360px minmax(0, 1fr);
+        align-items: start;
         gap: 44px;
     }
 
     .benefits__list {
-        gap: 22px 24px;
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 }
+
 
 
 @media (min-width: 768px) and (max-width: 1023px) {
@@ -125,7 +124,7 @@
     }
 
     .benefits__media {
-        max-width: 420px;
+        display: none;
     }
 }
 
@@ -148,10 +147,6 @@
 
     .benefits__image {
         aspect-ratio: 4 / 4;
-    }
-
-    .benefits__head {
-        margin-bottom: 24px;
     }
 
     .benefits__list {
