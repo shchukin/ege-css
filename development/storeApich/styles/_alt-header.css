@@ -359,3 +359,15 @@
                         display: none;
                     }
 }
+
+
+@media (max-height: 700px) {
+
+    .alt-header__fixed-part {
+        position: absolute;
+    }
+
+    .alt-header__dropdown {
+        position: absolute;
+    }
+}
