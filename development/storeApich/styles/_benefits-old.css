@@ -1,0 +1,157 @@
+.benefits-old {
+    display: grid;
+    grid-template-columns: 480px minmax(0, 1fr);
+    gap: 60px;
+    align-items: start;
+    padding-top: 42px;
+    padding-bottom: 42px;
+}
+    .benefits-old__media {
+        border-radius: 16px;
+        overflow: hidden;
+        background-color: var(--image-fallback);
+    }
+        .benefits-old__image {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+            vertical-align: top;
+        }
+
+    .benefits-old__body {
+
+    }
+        .benefits-old__heading {
+            margin-top: 0;
+            margin-bottom: 32px;
+        }
+
+        .benefits-old__list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+            .benefits-old__item {
+                display: flex;
+                align-items: flex-start;
+                gap: 16px;
+            }
+                .benefits-old__mark {
+                    flex-shrink: 0;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 30px;
+                    height: 30px;
+                    margin-top: 2px;
+                    border-radius: 50%;
+                    background-color: var(--brand-orange-5pct);
+                    color: var(--brand_orange);
+                }
+
+                .benefits-old__content {
+                    flex-grow: 1;
+                }
+                    .benefits-old__title {
+                        margin-top: 0;
+                        margin-bottom: 4px;
+                        font-family: var(--font-heading);
+                        font-weight: var(--font-weight-heading);
+                        font-size: 17px;
+                        line-height: 23px;
+                        color: var(--portal-black);
+                    }
+
+                    .benefits-old__text {
+                        margin-top: 0;
+                        margin-bottom: 0;
+                        font-size: 15px;
+                        line-height: 22px;
+                        color: var(--portal-grey-dark);
+                        text-wrap: balance;
+                    }
+
+        .benefits-old__slogan {
+            margin-top: 28px;
+            margin-bottom: 0;
+            padding-top: 24px;
+            border-top: 1px solid #E5E7EB;
+            font-family: var(--font-heading);
+            font-weight: var(--font-weight-heading);
+            font-size: 20px;
+            line-height: 26px;
+            color: var(--brand_orange);
+        }
+
+
+@media (min-width: 1024px) and (max-width: 1339px) {
+
+    .benefits-old {
+        grid-template-columns: 380px minmax(0, 1fr);
+        gap: 40px;
+        padding-top: 36px;
+        padding-bottom: 36px;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .benefits-old {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+        .benefits-old__media {
+            max-width: 440px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+}
+
+
+@media (max-width: 767px) {
+
+    .benefits-old {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-top: 26px;
+        padding-bottom: 26px;
+    }
+        .benefits-old__media {
+            border-radius: 12px;
+        }
+
+        .benefits-old__heading {
+            margin-bottom: 24px;
+        }
+
+        .benefits-old__list {
+            gap: 18px;
+        }
+            .benefits-old__item {
+                gap: 12px;
+            }
+                .benefits-old__title {
+                    font-size: 16px;
+                    line-height: 22px;
+                }
+
+                .benefits-old__text {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+
+        .benefits-old__slogan {
+            margin-top: 22px;
+            padding-top: 18px;
+            font-size: 18px;
+            line-height: 24px;
+        }
+}

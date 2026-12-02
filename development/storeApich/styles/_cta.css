@@ -1,0 +1,125 @@
+.cta {
+    padding-top: 72px;
+    padding-bottom: 84px;
+    background-color: #FFFFFF;
+}
+
+.cta__box {
+    padding: 48px 56px;
+    background-color: #F2F2F3;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    align-items: center;
+    gap: 48px;
+}
+
+.cta__title {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-heading);
+    font-size: 24px;
+    line-height: 33px;
+    color: var(--portal-black);
+}
+
+.cta__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cta__contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 12px 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+}
+
+.cta__contact-label {
+    font-size: 11px;
+    line-height: 15px;
+    letter-spacing: 0.03em;
+    color: var(--portal-grey-dark);
+}
+
+.cta__contact-link {
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--portal-black);
+    text-decoration: 1px underline transparent;
+    text-underline-offset: 3px;
+    word-break: break-word;
+    transition: text-decoration-color 150ms ease;
+}
+
+.cta__contact-link:hover {
+    text-decoration-color: currentColor;
+}
+
+
+@media (min-width: 1024px) and (max-width: 1339px) {
+
+    .cta {
+        padding-top: 60px;
+        padding-bottom: 68px;
+    }
+
+    .cta__box {
+        padding: 40px 44px;
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 36px;
+    }
+
+    .cta__title {
+        font-size: 21px;
+        line-height: 29px;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .cta {
+        padding-top: 48px;
+        padding-bottom: 56px;
+    }
+
+    .cta__box {
+        padding: 36px 32px;
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cta__title {
+        font-size: 21px;
+        line-height: 29px;
+    }
+}
+
+
+@media (max-width: 767px) {
+
+    .cta {
+        padding-top: 36px;
+        padding-bottom: 44px;
+    }
+
+    .cta__box {
+        padding: 28px 20px;
+        border-radius: 14px;
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cta__title {
+        font-size: 19px;
+        line-height: 26px;
+    }
+}

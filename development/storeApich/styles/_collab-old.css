@@ -1,8 +1,8 @@
-.collab {
+.collab-old {
     padding-top: 42px;
     padding-bottom: 42px;
 }
-    .collab__box {
+    .collab-old__box {
         padding: 48px 56px;
         background-color: var(--portal-black);
         border-radius: 24px;
@@ -12,10 +12,10 @@
         align-items: center;
         gap: 48px;
     }
-        .collab__content {
+        .collab-old__content {
 
         }
-            .collab__eyebrow {
+            .collab-old__eyebrow {
                 display: block;
                 font-weight: bold;
                 font-size: 12px;
@@ -25,7 +25,7 @@
                 color: #B8B8B3;
             }
 
-            .collab__heading {
+            .collab-old__heading {
                 margin-top: 12px;
                 margin-bottom: 0;
                 font-family: var(--font-heading);
@@ -35,23 +35,23 @@
                 color: #FFFFFF;
             }
 
-        .collab__contacts {
+        .collab-old__contacts {
 
         }
 
 
 @media (min-width: 1024px) and (max-width: 1339px) {
 
-    .collab {
+    .collab-old {
         padding-top: 36px;
         padding-bottom: 36px;
     }
-        .collab__box {
+        .collab-old__box {
             padding: 40px 44px;
             grid-template-columns: minmax(0, 1fr) 320px;
             gap: 36px;
         }
-        .collab__heading {
+        .collab-old__heading {
             font-size: 22px;
             line-height: 30px;
         }
@@ -60,17 +60,17 @@
 
 @media (min-width: 768px) and (max-width: 1023px) {
 
-    .collab {
+    .collab-old {
         padding-top: 32px;
         padding-bottom: 32px;
     }
-        .collab__box {
+        .collab-old__box {
             padding: 36px 32px;
             grid-template-columns: 1fr;
             gap: 28px;
             border-radius: 20px;
         }
-        .collab__heading {
+        .collab-old__heading {
             font-size: 22px;
             line-height: 30px;
         }
@@ -79,17 +79,17 @@
 
 @media (max-width: 767px) {
 
-    .collab {
+    .collab-old {
         padding-top: 26px;
         padding-bottom: 26px;
     }
-        .collab__box {
+        .collab-old__box {
             padding: 28px 22px;
             grid-template-columns: 1fr;
             gap: 22px;
             border-radius: 16px;
         }
-        .collab__heading {
+        .collab-old__heading {
             font-size: 20px;
             line-height: 27px;
         }
