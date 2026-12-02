@@ -171,3 +171,13 @@
 
             }
 }
+
+
+@media (min-width: 1024px) and (min-height: 700px) {
+
+    .alt-item__preview {
+        position: sticky;
+        top: calc(var(--alt-header-height) + 40px);
+        align-self: start;
+    }
+}
