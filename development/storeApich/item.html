@@ -19,7 +19,6 @@
         <!-- assets -->
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="fonts/fonts.css">
-        <link rel="stylesheet" href="vendors/photoswipe/photoswipe.css">
         <link rel="stylesheet" href="styles/style.css">
     </head>
     <body class="body">
@@ -179,8 +178,8 @@
                         <div class="alt-gallery" data-alt-gallery>
                             <div class="alt-gallery__thumbs">
                                 <button class="alt-gallery__control alt-gallery__control--prev" data-alt-gallery-thumbs-prev type="button" aria-label="Предыдущие миниатюры">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M12 8.295 6 14.295l1.41 1.41L12 11.125l4.59 4.58 1.41-1.41z"/>
+                                    <svg class="alt-gallery__chevron" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+                                        <path d="M6.83 12.796a1.125 1.125 0 0 1 0-1.591l6.75-6.75a1.125 1.125 0 0 1 1.59 1.59L9.216 12l5.955 5.954a1.125 1.125 0 0 1-1.591 1.591l-6.75-6.75Z"/>
                                     </svg>
                                 </button>
                                 <div class="swiper alt-gallery__thumbs-swiper" data-alt-gallery-thumbs>
@@ -238,16 +237,16 @@
                                     </div>
                                 </div>
                                 <button class="alt-gallery__control alt-gallery__control--next" data-alt-gallery-thumbs-next type="button" aria-label="Следующие миниатюры">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M16.59 8.295 12 12.875l-4.59-4.58L6 9.705l6 6 6-6z"/>
+                                    <svg class="alt-gallery__chevron" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+                                        <path d="M6.83 12.796a1.125 1.125 0 0 1 0-1.591l6.75-6.75a1.125 1.125 0 0 1 1.59 1.59L9.216 12l5.955 5.954a1.125 1.125 0 0 1-1.591 1.591l-6.75-6.75Z"/>
                                     </svg>
                                 </button>
                             </div>
 
                             <div class="alt-gallery__stage">
                                 <button class="alt-gallery__control alt-gallery__control--stage alt-gallery__control--prev" data-alt-gallery-main-prev type="button" aria-label="Предыдущий слайд">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M12 8.295 6 14.295l1.41 1.41L12 11.125l4.59 4.58 1.41-1.41z"/>
+                                    <svg class="alt-gallery__chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                        <path d="M6.83 12.796a1.125 1.125 0 0 1 0-1.591l6.75-6.75a1.125 1.125 0 0 1 1.59 1.59L9.216 12l5.955 5.954a1.125 1.125 0 0 1-1.591 1.591l-6.75-6.75Z"/>
                                     </svg>
                                 </button>
 
@@ -316,8 +315,8 @@
                                 </div>
 
                                 <button class="alt-gallery__control alt-gallery__control--stage alt-gallery__control--next" data-alt-gallery-main-next type="button" aria-label="Следующий слайд">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M16.59 8.295 12 12.875l-4.59-4.58L6 9.705l6 6 6-6z"/>
+                                    <svg class="alt-gallery__chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                        <path d="M6.83 12.796a1.125 1.125 0 0 1 0-1.591l6.75-6.75a1.125 1.125 0 0 1 1.59 1.59L9.216 12l5.955 5.954a1.125 1.125 0 0 1-1.591 1.591l-6.75-6.75Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -386,7 +385,7 @@
             </main>
 
             <!-- Panel -->
-            <div class="panel panel_grounded">
+            <div class="panel">
                 <div class="panel__detachable">
                     <input class="panel__visibility visuallyhidden" id="panel-visibility" type="checkbox" style="display: none;">
                     <label class="panel__show" for="panel-visibility">Развернуть</label>
@@ -703,7 +702,7 @@
 
 
         <!-- Куки -->
-        <div class="cookies" style="display: none;">
+        <div class="cookies">
             <div class="cookies__body">
                 Во время посещения сайта вы соглашаетесь с использованием нами файлов cookie, метрических программ, <a class="link link_classic-decoration" href="privacy-policy.html">Политикой конфиденциальности</a> и даёте согласие на обработку и трансграничную передачу персональных данных
             </div>
@@ -720,6 +719,7 @@
         <script src="../global/vendors/magnific-popup/dist/jquery.magnific-popup.min.js"></script>
         <script src="../global/vendors/outline/outline.js"></script>
         <script src="../global/vendors/swiper/swiper-bundle.min.js"></script>
+        <script src="../global/vendors/photoswipe/photoswipe.umd.min.js"></script>
 
         <script src="../global/scripts/mfp.js"></script>
         <script src="../global/scripts/up.js"></script>
@@ -741,7 +741,6 @@
 
         <!-- Apich -->
         <script async src="https://ndd-widget.landpro.site/widget.js"></script>
-        <script src="vendors/photoswipe/photoswipe.umd.min.js"></script>
         <script src="scripts/_purchase.js"></script>
         <script src="scripts/_alt-header.js"></script>
         <script src="scripts/_item-gallery.js"></script>
