@@ -8495,6 +8495,17 @@ body {
     line-height: 36px
   }
 }
+@media (min-width:1024px) and (min-height:700px) {
+  .alt-item__preview {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 120px;
+    top: calc(var(--alt-header-height) + 40px);
+    -ms-flex-item-align: start;
+        -ms-grid-row-align: start;
+        align-self: start
+  }
+}
 .alt-gallery {
   --alt-gallery-radius: 6px;
   --alt-gallery-thumb-border: 2px
