@@ -19,6 +19,7 @@
         <!-- assets -->
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="fonts/fonts.css">
+        <link rel="stylesheet" href="vendors/photoswipe/photoswipe.css">
         <link rel="stylesheet" href="styles/style.css">
     </head>
     <body class="body">
@@ -175,47 +176,149 @@
                         Восстанавливающий шампунь для всех типов волос с ароматом по мотивам Lost Cherry
                     </h1>
                     <div class="alt-item__preview">
-
-                        <div class="swiper swiper--gallery swiper--css-disabled-on-tablets-and-desktop">
-                            <div class="swiper-wrapper">
-                                <div class="swiper-slide">
-                                    <a class="thumb" href="#">
-                                        <img class="thumb__image" src="temp/7433602760.webp" alt="">
-                                    </a>
-                                </div>
-                                <div class="swiper-slide">
-                                    <a class="thumb" href="#">
-                                        <img class="thumb__image" src="temp/product-cards/product-card-b.png" alt="">
-                                    </a>
-                                </div>
-                                <div class="swiper-slide">
-                                    <a class="thumb" href="#">
-                                        <img class="thumb__image" src="temp/product-cards/product-card-c.png" alt="">
-                                    </a>
-                                </div>
-                                <div class="swiper-slide">
-                                    <a class="thumb" href="#">
-                                        <img class="thumb__image" src="temp/product-cards/product-card-d.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="swiper-footer">
-                                <button class="swiper-control swiper-control--prev" type="button">
-                                    <span class="swiper-icon">
-                                        <svg class="swiper-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                                            <path d="M6.83 12.796a1.125 1.125 0 0 1 0-1.591l6.75-6.75a1.125 1.125 0 0 1 1.59 1.59L9.216 12l5.955 5.954a1.125 1.125 0 0 1-1.591 1.591l-6.75-6.75Z"/>
-                                        </svg>
-                                    </span>
+                        <div class="alt-gallery" data-alt-gallery>
+                            <div class="alt-gallery__thumbs">
+                                <button class="alt-gallery__control alt-gallery__control--prev" data-alt-gallery-thumbs-prev type="button" aria-label="Предыдущие миниатюры">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 8.295 6 14.295l1.41 1.41L12 11.125l4.59 4.58 1.41-1.41z"/>
+                                    </svg>
                                 </button>
-                                <div class="swiper-pagination">
-
+                                <div class="swiper alt-gallery__thumbs-swiper" data-alt-gallery-thumbs>
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb alt-gallery__thumb--current" type="button" aria-label="Фото 1" aria-current="true">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/14989547313.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb" type="button" aria-label="Фото 2">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/7610191587.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb" type="button" aria-label="Фото 3">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/7610232264.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb" type="button" aria-label="Фото 4">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/7610232270.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb" type="button" aria-label="Фото 5">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/7610232272.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb" type="button" aria-label="Фото 6">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/7610232273.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb" type="button" aria-label="Фото 7">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/7610232274.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb" type="button" aria-label="Фото 8">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/7610232302.webp" width="750" height="1000" alt="">
+                                            </button>
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__thumb-slide">
+                                            <button class="alt-gallery__thumb alt-gallery__thumb--video" type="button" aria-label="Видео">
+                                                <img class="alt-gallery__thumb-image" src="temp/item/asset_0_h264-poster.jpg" width="600" height="800" alt="">
+                                                <span class="alt-gallery__thumb-play" aria-hidden="true">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                                        <path d="M8 5v14l11-7z"/>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+                                    </div>
                                 </div>
-                                <button class="swiper-control swiper-control--next" type="button">
-                                    <span class="swiper-icon">
-                                        <svg class="swiper-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                                            <path d="M17.17 11.204c.44.44.44 1.152 0 1.591l-6.75 6.75a1.125 1.125 0 0 1-1.59-1.59L14.784 12 8.829 6.045a1.125 1.125 0 1 1 1.591-1.59l6.75 6.75Z"/>
-                                        </svg>
-                                    </span>
+                                <button class="alt-gallery__control alt-gallery__control--next" data-alt-gallery-thumbs-next type="button" aria-label="Следующие миниатюры">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M16.59 8.295 12 12.875l-4.59-4.58L6 9.705l6 6 6-6z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <div class="alt-gallery__stage">
+                                <button class="alt-gallery__control alt-gallery__control--stage alt-gallery__control--prev" data-alt-gallery-main-prev type="button" aria-label="Предыдущий слайд">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 8.295 6 14.295l1.41 1.41L12 11.125l4.59 4.58 1.41-1.41z"/>
+                                    </svg>
+                                </button>
+
+                                <div class="swiper alt-gallery__main-swiper" data-alt-gallery-main>
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/14989547313.webp" width="750" height="1000" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/7610191587.webp" width="750" height="1000" loading="lazy" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/7610232264.webp" width="750" height="1000" loading="lazy" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/7610232270.webp" width="750" height="1000" loading="lazy" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/7610232272.webp" width="750" height="1000" loading="lazy" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/7610232273.webp" width="750" height="1000" loading="lazy" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/7610232274.webp" width="750" height="1000" loading="lazy" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item">
+                                            <img class="alt-gallery__image" src="temp/item/7610232302.webp" width="750" height="1000" loading="lazy" alt="">
+                                        </div>
+                                        <div class="swiper-slide alt-gallery__item alt-gallery__item--video">
+                                            <video class="alt-gallery__image alt-gallery__image--video"
+                                                   src="temp/item/asset_0_h264.mp4"
+                                                   poster="temp/item/asset_0_h264-poster.jpg"
+                                                   width="600"
+                                                   height="800"
+                                                   autoplay
+                                                   loop
+                                                   muted
+                                                   playsinline
+                                                   preload="metadata"
+                                                   data-alt-gallery-video></video>
+                                            <button class="alt-gallery__fs" data-alt-gallery-video-fs type="button" aria-label="Открыть на весь экран">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path d="M5 19v-6h2v2.6l8.6-8.6H13V5h6v6h-2V8.4L8.4 17H11v2H5Z"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-footer alt-gallery__mobile-footer">
+                                        <button class="swiper-control swiper-control--prev" data-alt-gallery-mobile-prev type="button">
+                                            <span class="swiper-icon">
+                                                <svg class="swiper-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                                    <path d="M6.83 12.796a1.125 1.125 0 0 1 0-1.591l6.75-6.75a1.125 1.125 0 0 1 1.59 1.59L9.216 12l5.955 5.954a1.125 1.125 0 0 1-1.591 1.591l-6.75-6.75Z"/>
+                                                </svg>
+                                            </span>
+                                        </button>
+                                        <div class="swiper-pagination" data-alt-gallery-pagination></div>
+                                        <button class="swiper-control swiper-control--next" data-alt-gallery-mobile-next type="button">
+                                            <span class="swiper-icon">
+                                                <svg class="swiper-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                                    <path d="M17.17 11.204c.44.44.44 1.152 0 1.591l-6.75 6.75a1.125 1.125 0 0 1-1.59-1.59L14.784 12 8.829 6.045a1.125 1.125 0 1 1 1.591-1.59l6.75 6.75Z"/>
+                                                </svg>
+                                            </span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <button class="alt-gallery__control alt-gallery__control--stage alt-gallery__control--next" data-alt-gallery-main-next type="button" aria-label="Следующий слайд">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M16.59 8.295 12 12.875l-4.59-4.58L6 9.705l6 6 6-6z"/>
+                                    </svg>
                                 </button>
                             </div>
                         </div>
@@ -283,7 +386,7 @@
             </main>
 
             <!-- Panel -->
-            <div class="panel">
+            <div class="panel panel_grounded">
                 <div class="panel__detachable">
                     <input class="panel__visibility visuallyhidden" id="panel-visibility" type="checkbox" style="display: none;">
                     <label class="panel__show" for="panel-visibility">Развернуть</label>
@@ -638,8 +741,10 @@
 
         <!-- Apich -->
         <script async src="https://ndd-widget.landpro.site/widget.js"></script>
+        <script src="vendors/photoswipe/photoswipe.umd.min.js"></script>
         <script src="scripts/_purchase.js"></script>
         <script src="scripts/_alt-header.js"></script>
+        <script src="scripts/_item-gallery.js"></script>
 
     </body>
 </html>

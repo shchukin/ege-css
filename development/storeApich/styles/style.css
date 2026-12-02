@@ -29,6 +29,7 @@
 @import url("_link.css");
 @import url("_window.css");
 @import url("_title.css");
+@import url("_thumb.css");
 
 /* Apich overrides */
 @import url("_shelf.css");
@@ -49,6 +50,7 @@
 @import url("_article-teaser.css");
 @import url("_catalog.css");
 @import url("_alt-item.css");
+@import url("_alt-gallery.css");
 @import url("_blog.css");
 @import url("_post.css");
 @import url("_features.css");
