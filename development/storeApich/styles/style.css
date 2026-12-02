@@ -31,6 +31,7 @@
 @import url("_window.css");
 @import url("_title.css");
 @import url("_thumb.css");
+@import url("_product.css");
 
 /* Apich overrides */
 @import url("_shelf.css");
