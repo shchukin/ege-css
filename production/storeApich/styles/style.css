@@ -7356,6 +7356,9 @@ div.pswp__img--placeholder {
 .thumb--video:hover::after {
   transform: translate(-50%,-50%) scale(1.06)
 }
+.product__image {
+  aspect-ratio: 3/4
+}
 .shelf__sub-heading {
   margin-top: 12px
 }
@@ -7763,6 +7766,8 @@ body {
 }
 .collections__more {
   margin-top: 12px;
+  font-size: 14px;
+  line-height: 20px;
   text-align: center
 }
 .collections__list {
