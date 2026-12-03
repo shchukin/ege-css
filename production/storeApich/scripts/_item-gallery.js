@@ -14,15 +14,12 @@
         const mainNextBtn = galleryRoot.querySelector('[data-alt-gallery-main-next]');
         const thumbsPrevBtn = galleryRoot.querySelector('[data-alt-gallery-thumbs-prev]');
         const thumbsNextBtn = galleryRoot.querySelector('[data-alt-gallery-thumbs-next]');
-        const mobilePrevBtn = galleryRoot.querySelector('[data-alt-gallery-mobile-prev]');
-        const mobileNextBtn = galleryRoot.querySelector('[data-alt-gallery-mobile-next]');
-        const paginationEl = galleryRoot.querySelector('[data-alt-gallery-pagination]');
 
         if (!mainEl || typeof Swiper === 'undefined') return;
 
         const mainSlides = Array.from(mainEl.querySelectorAll('.alt-gallery__item'));
         const thumbButtons = thumbsEl
-            ? Array.from(thumbsEl.querySelectorAll('.alt-gallery__thumb'))
+            ? Array.from(thumbsEl.querySelectorAll('.alt-gallery__thumbnail'))
             : [];
         const pageVideos = Array.from(mainEl.querySelectorAll('[data-alt-gallery-video]'));
         const videoFsBtns = Array.from(mainEl.querySelectorAll('[data-alt-gallery-video-fs]'));
@@ -45,7 +42,7 @@
         function updateActiveThumb(activeIndex) {
             thumbButtons.forEach((btn, idx) => {
                 const isCurrent = idx === activeIndex;
-                btn.classList.toggle('alt-gallery__thumb--current', isCurrent);
+                btn.classList.toggle('alt-gallery__thumbnail--current', isCurrent);
                 if (isCurrent) {
                     btn.setAttribute('aria-current', 'true');
                 } else {
@@ -171,6 +168,7 @@
             const pswp = new PhotoSwipe({
                 dataSource: dataSource,
                 index: initialIndex,
+                loop: false,
                 bgOpacity: 0.9,
             });
 
@@ -337,17 +335,19 @@
                 thumbsSwiper = null;
             }
 
-            if (isDesktop && thumbsEl) {
+            if (thumbsEl) {
                 thumbsSwiper = new Swiper(thumbsEl, {
-                    direction: 'vertical',
+                    direction: isDesktop ? 'vertical' : 'horizontal',
                     slidesPerView: 'auto',
-                    spaceBetween: 10,
+                    spaceBetween: isDesktop ? 10 : 8,
                     freeMode: true,
                     watchSlidesProgress: true,
-                    navigation: {
-                        prevEl: thumbsPrevBtn,
-                        nextEl: thumbsNextBtn,
-                    },
+                    navigation: isDesktop
+                        ? {
+                              prevEl: thumbsPrevBtn,
+                              nextEl: thumbsNextBtn,
+                          }
+                        : false,
                     on: {
                         init: updateArrowButtons,
                         slideChange: updateArrowButtons,
@@ -396,20 +396,13 @@
                     spaceBetween: parseInt(containerPadding, 10) || 20,
                     speed: 400,
                     noSwipingSelector: '.alt-gallery__fs',
-                    navigation: {
-                        prevEl: mobilePrevBtn,
-                        nextEl: mobileNextBtn,
-                        disabledClass: 'swiper-control--disabled',
-                    },
-                    pagination: {
-                        el: paginationEl,
-                        clickable: true,
-                    },
                     on: {
-                        init: function () {
+                        init: function (swiper) {
+                            updateActiveThumb(swiper.activeIndex);
                             syncPageVideoPlayback();
                         },
-                        slideChange: function () {
+                        slideChange: function (swiper) {
+                            updateActiveThumb(swiper.activeIndex);
                             syncPageVideoPlayback();
                         },
                     },
