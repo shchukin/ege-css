@@ -19,6 +19,55 @@
 }
 
 
+.wysiwyg--secondary {
+    font-size: 14px;
+    line-height: 22px;
+    color: var(--portal-grey-dark, #616161);
+}
+    .wysiwyg--secondary p {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .wysiwyg--secondary p:first-child {
+        margin-top: 0;
+    }
+
+    .wysiwyg--secondary p:last-child {
+        margin-bottom: 0;
+    }
+
+    .wysiwyg--secondary ul,
+    .wysiwyg--secondary ol {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding-left: 18px;
+    }
+
+    .wysiwyg--secondary ul:first-child,
+    .wysiwyg--secondary ol:first-child {
+        margin-top: 0;
+    }
+
+    .wysiwyg--secondary ul:last-child,
+    .wysiwyg--secondary ol:last-child {
+        margin-bottom: 0;
+    }
+
+    .wysiwyg--secondary li {
+        margin-top: 4px;
+        margin-bottom: 4px;
+    }
+
+    .wysiwyg--secondary li:first-child {
+        margin-top: 0;
+    }
+
+    .wysiwyg--secondary li:last-child {
+        margin-bottom: 0;
+    }
+
+
 .wysiwyg--about-page {
     font-size: 17px;
     line-height: 26px;
