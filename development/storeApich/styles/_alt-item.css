@@ -2,16 +2,6 @@
     padding-top: 20px;
     padding-bottom: 80px;
 }
-    .alt-item__smartphone-heading {
-        margin-top: 0;
-        margin-bottom: 0;
-        font-family: var(--font-heading);
-        font-weight: var(--font-weight-heading);
-        font-size: 28px;
-        line-height: 34px;
-        text-wrap: balance;
-    }
-
     .alt-item__preview {
         margin-top: 16px;
     }
@@ -22,19 +12,18 @@
     .alt-item__content {
         margin-top: 20px;
     }
-        .alt-item__desktop-heading {
-            display: none;
+        .alt-item__heading {
             margin-top: 0;
             margin-bottom: 0;
             font-family: var(--font-heading);
             font-weight: var(--font-weight-heading);
-            font-size: 32px;
-            line-height: 38px;
+            font-size: 28px;
+            line-height: 34px;
             text-wrap: balance;
         }
 
         .alt-item__intro {
-
+            margin-top: 20px;
         }
 
         .alt-item__purchase {
@@ -88,6 +77,27 @@
 }
 
 
+@media (max-width: 1023px) {
+
+    .alt-item__wrap {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .alt-item__content {
+        display: contents;
+    }
+
+    .alt-item__heading {
+        order: -2;
+    }
+
+    .alt-item__preview {
+        order: -1;
+    }
+}
+
+
 @media (min-width: 768px) {
 
     .alt-item__preview {
@@ -115,10 +125,6 @@
             grid-template-columns: 520fr 640fr;
             gap: 36px;
         }
-            .alt-item__smartphone-heading {
-                display: none;
-            }
-
             .alt-item__preview {
                 margin-top: 0;
             }
@@ -126,8 +132,9 @@
             .alt-item__content {
                 margin-top: 0;
             }
-                .alt-item__desktop-heading {
-                    display: block;
+                .alt-item__heading {
+                    font-size: 32px;
+                    line-height: 38px;
                 }
 
                 .alt-item__intro {
@@ -157,7 +164,7 @@
 
             }
 
-            .alt-item__desktop-heading {
+            .alt-item__heading {
                 font-size: 36px;
                 line-height: 42px;
             }

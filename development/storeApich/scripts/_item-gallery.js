@@ -42,7 +42,7 @@
         function updateActiveThumb(activeIndex) {
             thumbButtons.forEach((btn, idx) => {
                 const isCurrent = idx === activeIndex;
-                btn.classList.toggle('alt-gallery__thumbnailnail--current', isCurrent);
+                btn.classList.toggle('alt-gallery__thumbnail--current', isCurrent);
                 if (isCurrent) {
                     btn.setAttribute('aria-current', 'true');
                 } else {

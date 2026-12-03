@@ -37,8 +37,8 @@
                     border-color: rgba(44 44 44 / 35%);
                 }
 
-                .alt-gallery__thumbnailnail--current,
-                .alt-gallery__thumbnailnail--current:hover {
+                .alt-gallery__thumbnail--current,
+                .alt-gallery__thumbnail--current:hover {
                     border-color: var(--brand_orange);
                     cursor: default;
                 }
