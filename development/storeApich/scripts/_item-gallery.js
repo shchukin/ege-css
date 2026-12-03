@@ -19,7 +19,7 @@
 
         const mainSlides = Array.from(mainEl.querySelectorAll('.alt-gallery__item'));
         const thumbButtons = thumbsEl
-            ? Array.from(thumbsEl.querySelectorAll('.alt-gallery__thumb'))
+            ? Array.from(thumbsEl.querySelectorAll('.alt-gallery__thumbnail'))
             : [];
         const pageVideos = Array.from(mainEl.querySelectorAll('[data-alt-gallery-video]'));
         const videoFsBtns = Array.from(mainEl.querySelectorAll('[data-alt-gallery-video-fs]'));
@@ -42,7 +42,7 @@
         function updateActiveThumb(activeIndex) {
             thumbButtons.forEach((btn, idx) => {
                 const isCurrent = idx === activeIndex;
-                btn.classList.toggle('alt-gallery__thumb--current', isCurrent);
+                btn.classList.toggle('alt-gallery__thumbnailnail--current', isCurrent);
                 if (isCurrent) {
                     btn.setAttribute('aria-current', 'true');
                 } else {
