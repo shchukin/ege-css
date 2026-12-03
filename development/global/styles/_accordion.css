@@ -1,0 +1,82 @@
+.accordion {
+    border-top: 1px solid #E9E8E8;
+}
+    .accordion__item {
+        border-bottom: 1px solid #E9E8E8;
+    }
+
+    .accordion__item::details-content {
+        interpolate-size: allow-keywords;
+        overflow: clip;
+        contain: layout;
+    }
+
+    .accordion__item:not([open])::details-content {
+        block-size: 0;
+    }
+
+    .accordion__summary {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 16px 8px;
+        font-family: var(--font-heading);
+        font-weight: var(--font-weight-heading);
+        font-size: 16px;
+        line-height: 22px;
+        color: var(--portal-black);
+        cursor: pointer;
+        user-select: none;
+        transition: background-color 0.15s ease,
+                    color 0.15s ease;
+    }
+
+    .accordion__summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .accordion__summary:hover {
+        background-color: var(--brand-orange-5pct);
+        color: var(--brand_orange);
+    }
+
+    .accordion__summary:focus-visible {
+        outline: 2px solid var(--brand_orange);
+        outline-offset: -2px;
+        border-radius: 3px;
+    }
+        .accordion__title {
+
+        }
+
+        .accordion__chevron {
+            flex-shrink: 0;
+            vertical-align: top;
+            fill: currentColor;
+            transform: rotate(0deg);
+        }
+
+        .accordion__item[open] > .accordion__summary .accordion__chevron {
+            transform: scaleY(-1);
+        }
+
+        .accordion__body {
+            padding: 4px 8px 18px;
+        }
+
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .accordion__chevron {
+        transition: transform 0.2s ease;
+    }
+
+    .accordion__item::details-content {
+        transition: block-size, content-visibility, display;
+        transition-duration: 0.25s;
+        transition-timing-function: ease-in-out;
+        transition-behavior: allow-discrete;
+    }
+}

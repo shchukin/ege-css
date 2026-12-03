@@ -10,6 +10,7 @@
 @import url("../../global/styles/_portal-title.css");
 @import url("../../global/styles/_portal-media.css");
 @import url("../../global/styles/_portal-logo.css");
+@import url("../../global/styles/_accordion.css");
 
 @import url("_portal-logo.css");
 
@@ -53,7 +54,6 @@
 @import url("_catalog.css");
 @import url("_alt-item.css");
 @import url("_alt-gallery.css");
-@import url("_accordion.css");
 @import url("_blog.css");
 @import url("_post.css");
 @import url("_features.css");
