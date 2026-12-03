@@ -249,6 +249,14 @@
         transition: fill 0.15s ease;
     }
 
+    .alt-gallery__control--prev .alt-gallery__chevron {
+        transform: rotate(90deg);
+    }
+
+    .alt-gallery__control--next .alt-gallery__chevron {
+        transform: rotate(-90deg);
+    }
+
     .alt-gallery__control:hover:not(:disabled) .alt-gallery__chevron {
         fill: #FFFFFF;
     }

@@ -33,6 +33,8 @@
 @import url("_title.css");
 @import url("_thumb.css");
 @import url("_product.css");
+@import url("_amount.css");
+@import url("_no-actions.css");
 
 /* Apich overrides */
 @import url("_shelf.css");

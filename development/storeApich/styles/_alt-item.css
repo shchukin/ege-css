@@ -58,7 +58,66 @@
 
             .alt-item__operations {
                 margin-top: 24px;
+                width: fit-content;
+                margin-left: auto;
+                margin-right: auto;
+                gap: 16px;
             }
+                .alt-item__buy {
+                    position: relative;
+                    overflow: hidden;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 10px;
+                    min-width: 240px;
+                    width: 100%;
+                    max-width: 300px;
+                    height: 54px;
+                    padding: 0 32px;
+                    border-radius: 8px;
+                    background: linear-gradient(180deg, #3A3A3A 0%, #222222 100%);
+                    font-family: var(--font-heading);
+                    font-weight: 600;
+                    font-size: 16px;
+                    line-height: 20px;
+                    letter-spacing: 0.3px;
+                    text-transform: none;
+                    color: #FFFFFF;
+                    box-shadow: 0 10px 24px rgba(44 44 44 / 22%), 0 2px 6px rgba(44 44 44 / 12%) !important;
+                    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+                }
+
+                .alt-item__buy::after {
+                    content: "";
+                    position: absolute;
+                    inset: 0;
+                    background: linear-gradient(110deg, transparent 25%, rgba(255 255 255 / 14%) 50%, transparent 75%);
+                    transform: translateX(-120%);
+                    transition: transform 0.55s ease;
+                    pointer-events: none;
+                }
+
+                .alt-item__buy:hover {
+                    background: linear-gradient(180deg, #2E2E2E 0%, #161616 100%);
+                    transform: translateY(-1px);
+                    box-shadow: 0 14px 28px rgba(44 44 44 / 28%), 0 4px 10px rgba(44 44 44 / 16%) !important;
+                }
+
+                .alt-item__buy:hover::after {
+                    transform: translateX(120%);
+                }
+
+                .alt-item__buy:active {
+                    transform: translateY(0);
+                    box-shadow: 0 6px 14px rgba(44 44 44 / 22%) !important;
+                }
+
+                    .alt-item__buy-icon {
+                        flex-shrink: 0;
+                        width: 20px;
+                        height: 20px;
+                    }
 
         .alt-item__description {
             margin-top: 24px;

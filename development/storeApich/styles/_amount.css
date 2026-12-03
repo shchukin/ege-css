@@ -1,0 +1,51 @@
+.amount--large {
+    width: 180px;
+    height: 54px;
+    padding: 4px;
+    gap: 6px;
+    border: 1px solid #E4E4E4;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    transition: border-color 0.15s ease;
+}
+
+.amount--large:focus-within {
+    border-color: var(--brand_orange);
+}
+
+    .amount--large .amount__action {
+        flex-shrink: 0;
+        width: 44px;
+        height: 44px;
+        border-radius: 6px;
+        background-color: #F4F4F4;
+        background-size: 18px 18px;
+        transition: background-color 0.15s ease;
+    }
+
+    .amount--large .amount__action:hover {
+        background-color: #E8E8E8;
+    }
+
+    .amount--large .amount__action_delete {
+        background-size: 22px 22px;
+    }
+
+    .amount--large .amount__input {
+        flex-grow: 1;
+        min-width: 0;
+    }
+
+        .amount--large .amount__input .input__widget {
+            width: 100%;
+            height: 44px;
+            padding: 0;
+            border: none;
+            background-color: transparent;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 18px;
+            line-height: 22px;
+            color: var(--brand_orange);
+            box-shadow: none;
+        }
