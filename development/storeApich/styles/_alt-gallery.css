@@ -1,13 +1,79 @@
 .alt-gallery {
     --alt-gallery-radius: 6px;
     --alt-gallery-thumb-border: 2px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .alt-gallery__thumbs {
-    display: none;
+    order: 2;
+    position: relative;
+    user-select: none;
+}
+
+.alt-gallery__thumbs-swiper {
+    overflow: visible;
+}
+
+.alt-gallery__thumb-slide {
+    width: calc((100% - 32px) / 5);
+    height: auto;
+}
+
+.alt-gallery__thumb {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: var(--alt-gallery-thumb-border);
+    border: 2px solid transparent;
+    border-radius: var(--alt-gallery-radius);
+    background-color: #FFFFFF;
+    cursor: pointer;
+    overflow: hidden;
+    transition: border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.alt-gallery__thumb:hover {
+    border-color: rgba(44, 44, 44, 0.35);
+}
+
+.alt-gallery__thumb--current,
+.alt-gallery__thumb--current:hover {
+    border-color: var(--brand_orange);
+    cursor: default;
+}
+
+.alt-gallery__thumb-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: calc(var(--alt-gallery-radius) - 3px);
+    background-color: #F4F4F4;
+}
+
+.alt-gallery__thumb-play {
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    width: 24px;
+    height: 24px;
+    border: 1px solid rgba(44, 44, 44, 0.12);
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: var(--brand_orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+    backdrop-filter: blur(2px);
 }
 
 .alt-gallery__stage {
+    order: 1;
     position: relative;
 }
 
@@ -82,14 +148,13 @@
 @media (min-width: 768px) {
 
     .alt-gallery {
-        display: flex;
+        flex-direction: row;
         align-items: stretch;
         gap: 12px;
     }
 
     .alt-gallery__thumbs {
-        position: relative;
-        display: block;
+        order: 0;
         flex-shrink: 0;
         width: 82px;
     }
@@ -103,61 +168,12 @@
     }
 
     .alt-gallery__thumb-slide {
-        height: auto;
-    }
-
-    .alt-gallery__thumb {
-        position: relative;
-        display: block;
-        width: 100%;
-        padding: var(--alt-gallery-thumb-border);
-        border: 2px solid transparent;
-        border-radius: var(--alt-gallery-radius);
-        background-color: #FFFFFF;
-        cursor: pointer;
-        overflow: hidden;
-        transition: border-color 0.15s ease, opacity 0.15s ease;
-    }
-
-    .alt-gallery__thumb:hover {
-        border-color: rgba(44, 44, 44, 0.35);
-    }
-
-    .alt-gallery__thumb--current,
-    .alt-gallery__thumb--current:hover {
-        border-color: var(--brand_orange);
-        cursor: default;
-    }
-
-    .alt-gallery__thumb-image {
-        display: block;
         width: 100%;
         height: auto;
-        aspect-ratio: 3 / 4;
-        object-fit: cover;
-        border-radius: calc(var(--alt-gallery-radius) - 3px);
-        background-color: #F4F4F4;
-    }
-
-    .alt-gallery__thumb-play {
-        position: absolute;
-        right: 6px;
-        bottom: 6px;
-        width: 24px;
-        height: 24px;
-        border: 1px solid rgba(44, 44, 44, 0.12);
-        border-radius: 50%;
-        background-color: rgba(255, 255, 255, 0.9);
-        color: var(--brand_orange);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-        pointer-events: none;
-        backdrop-filter: blur(2px);
     }
 
     .alt-gallery__stage {
+        order: 0;
         flex-grow: 1;
         min-width: 0;
     }
@@ -172,10 +188,6 @@
     .alt-gallery__item {
         height: 100%;
         aspect-ratio: auto;
-    }
-
-    .alt-gallery__mobile-footer {
-        display: none;
     }
 
     .alt-gallery__fs {
@@ -244,14 +256,6 @@
 
     .alt-gallery__control:hover:not(:disabled) .alt-gallery__chevron {
         fill: #FFFFFF;
-    }
-
-    .alt-gallery__control--prev .alt-gallery__chevron {
-        transform: rotate(90deg);
-    }
-
-    .alt-gallery__control--next .alt-gallery__chevron {
-        transform: rotate(-90deg);
     }
 
     .alt-gallery__control--stage {
