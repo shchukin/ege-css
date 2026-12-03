@@ -15,6 +15,9 @@
     .alt-item__preview {
         margin-top: 16px;
     }
+        .alt-item__accordion {
+            margin-top: 48px;
+        }
 
     .alt-item__content {
         margin-top: 20px;
@@ -170,14 +173,4 @@
             .alt-item__description {
 
             }
-}
-
-
-@media (min-width: 1024px) and (min-height: 700px) {
-
-    .alt-item__preview {
-        position: sticky;
-        top: calc(var(--alt-header-height) + 40px);
-        align-self: start;
-    }
 }
