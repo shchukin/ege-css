@@ -1220,8 +1220,63 @@
                 </section>
             </div>
 
+            <section class="newsletter" aria-labelledby="newsletter-heading">
+                <div class="newsletter__wrap container">
+                    <div class="newsletter__brand">
+                        <p class="newsletter__tagline">
+                            Красивая косметика для красивой тебя
+                        </p>
+                        <div class="newsletter__media">
+                            <img class="newsletter__image"
+                                 src="images/push@1x.jpg"
+                                 srcset="images/push@2x.jpg 2x"
+                                 width="700"
+                                 height="620"
+                                 alt=""
+                                 loading="lazy"
+                                 decoding="async"
+                            >
+                        </div>
+                    </div>
+                    <div class="newsletter__content">
+                        <h2 class="newsletter__heading" id="newsletter-heading">
+                            Присоединяйтесь к&nbsp;нашей рассылке, чтобы быть в&nbsp;курсе последних новостей, акций и&nbsp;новинок
+                        </h2>
+                        <form class="newsletter__form" action="#" method="post">
+                            <div class="newsletter__field">
+                                <label class="visuallyhidden" for="newsletter-email">Ваш e-mail</label>
+                                <input class="newsletter__input"
+                                       id="newsletter-email"
+                                       name="email"
+                                       type="email"
+                                       inputmode="email"
+                                       autocomplete="email"
+                                       placeholder="Ваш e-mail"
+                                       required
+                                >
+                            </div>
+                            <label class="newsletter__consent">
+                                <input class="newsletter__checkbox"
+                                       name="consent"
+                                       type="checkbox"
+                                       required
+                                >
+                                <span class="newsletter__consent-text">
+                                    Подтверждаю согласие на&nbsp;обработку персональных данных, с&nbsp;<a class="newsletter__link" href="privacy-policy.html">Политикой обработки персональных данных</a> ознакомлен
+                                </span>
+                            </label>
+                            <div class="newsletter__actions">
+                                <button class="newsletter__submit" type="submit">
+                                    Подписаться
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
             <!-- Panel -->
-            <div class="panel panel_grounded">
+            <div class="panel" style="display: none">
                 <div class="panel__detachable">
                     <input class="panel__visibility visuallyhidden" id="panel-visibility" type="checkbox" style="display: none;">
                     <label class="panel__show" for="panel-visibility">Развернуть</label>

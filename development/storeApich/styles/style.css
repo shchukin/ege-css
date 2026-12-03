@@ -54,6 +54,7 @@
 @import url("_blog-preview.css");
 @import url("_article-teaser.css");
 @import url("_catalog.css");
+@import url("_catalog-category.css");
 @import url("_alt-item.css");
 @import url("_alt-gallery.css");
 @import url("_related-products.css");
@@ -81,5 +82,6 @@
 @import url("_push.css");
 @import url("_campaigns.css");
 @import url("_special.css");
+@import url("_newsletter.css");
 
 
