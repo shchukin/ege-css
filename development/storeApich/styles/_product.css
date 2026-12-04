@@ -1,3 +1,37 @@
 .product__image {
     aspect-ratio: 3 / 4;
 }
+
+@media (min-width: 768px) {
+
+    .product--smaller {
+
+    }
+        .product--smaller .product__body {
+            padding: 12px 10px 14px;
+            min-height: 0;
+        }
+            .product--smaller .product__title {
+                margin-top: 4px;
+                font-size: 16px;
+                line-height: 20px;
+            }
+                .product--smaller .product__link {
+                    padding: 0;
+                }
+
+            .product--smaller .product__price {
+                margin-top: 6px;
+                font-size: 14px;
+                line-height: 18px;
+            }
+
+            .product--smaller .product__operations {
+                padding-top: 10px;
+            }
+                .product--smaller .product__operations .button_size_smaller {
+                    padding: 9px 18px;
+                    font-size: 12px;
+                    line-height: 15px;
+                }
+}
