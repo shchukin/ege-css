@@ -7478,6 +7478,33 @@ div.pswp__img--placeholder {
 .product__image {
   aspect-ratio: 3/4
 }
+@media (min-width:768px) {
+  .product--smaller .product__body {
+    padding: 12px 10px 14px;
+    min-height: 0
+  }
+  .product--smaller .product__title {
+    margin-top: 4px;
+    font-size: 16px;
+    line-height: 20px
+  }
+  .product--smaller .product__link {
+    padding: 0
+  }
+  .product--smaller .product__price {
+    margin-top: 6px;
+    font-size: 14px;
+    line-height: 18px
+  }
+  .product--smaller .product__operations {
+    padding-top: 10px
+  }
+  .product--smaller .product__operations .button_size_smaller {
+    padding: 9px 18px;
+    font-size: 12px;
+    line-height: 15px
+  }
+}
 .amount--large {
   width: 180px;
   height: 54px;
@@ -8551,6 +8578,12 @@ body {
 .catalog__showcase:first-child {
   margin-top: 0
 }
+.catalog--5-tiles .catalog__showcase {
+  margin-top: 52px
+}
+.catalog--5-tiles .catalog__showcase:first-child {
+  margin-top: 0
+}
 .catalog-category__heading {
   margin-top: 0;
   margin-bottom: 0;
@@ -8568,13 +8601,17 @@ body {
   display: grid;
   -ms-grid-columns: minmax(0,1fr) minmax(0,3fr);
       grid-template-columns: minmax(0,1fr) minmax(0,3fr);
-  gap: 24px;
+  gap: 12px 24px;
   margin-top: 30px;
   margin-top: calc(var(--landing-heading-gap) - 12px)
 }
+.catalog-category--5-tiles .catalog-category__body {
+  -ms-grid-columns: calc((100% - 48px)/ 5) minmax(0,1fr);
+      grid-template-columns: calc((100% - 48px)/ 5) minmax(0,1fr);
+  gap: 12px
+}
 .catalog-category__banner {
   display: block;
-  margin-bottom: 42px;
   min-height: 320px
 }
 .catalog-category__banner .collections__illustration {
@@ -8585,6 +8622,10 @@ body {
 }
 .catalog-category__carousel {
   min-width: 0
+}
+.catalog-category__body > .swiper-footer {
+  grid-column: 1/-1;
+  margin-top: 0
 }
 .catalog-category__arrow {
   display: none
@@ -8666,6 +8707,11 @@ body {
   .catalog-category__body {
     gap: 16px
   }
+  .catalog-category--5-tiles .catalog-category__body {
+    -ms-grid-columns: calc((100% - 36px)/ 4) minmax(0,1fr);
+        grid-template-columns: calc((100% - 36px)/ 4) minmax(0,1fr);
+    gap: 12px
+  }
 }
 @media (min-width:768px) and (max-width:1023px) {
   .catalog-category__body {
@@ -8673,12 +8719,18 @@ body {
         grid-template-columns: minmax(0,1fr) minmax(0,2fr);
     gap: 16px
   }
+  .catalog-category--5-tiles .catalog-category__body {
+    -ms-grid-columns: calc((100% - 24px)/ 3) minmax(0,1fr);
+        grid-template-columns: calc((100% - 24px)/ 3) minmax(0,1fr);
+    gap: 12px
+  }
   .catalog-category__banner {
     -ms-flex-preferred-size: auto;
         flex-basis: auto
   }
 }
 @media (max-width:767px) {
+  .catalog-category--5-tiles .catalog-category__body,
   .catalog-category__body {
     -ms-grid-columns: minmax(0,1fr);
         grid-template-columns: minmax(0,1fr);
@@ -8702,11 +8754,21 @@ body {
   margin-top: 30px;
   margin-top: calc(var(--landing-heading-gap) - 12px)
 }
+.category--5-tiles .category__list {
+  -ms-grid-columns: (minmax(0,1fr))[5];
+      grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 12px
+}
 @media (min-width:1024px) and (max-width:1339px) {
   .category__list {
     -ms-grid-columns: (minmax(0,1fr))[3];
         grid-template-columns: repeat(3,minmax(0,1fr));
     gap: 32px 16px
+  }
+  .category--5-tiles .category__list {
+    -ms-grid-columns: (minmax(0,1fr))[4];
+        grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 12px
   }
 }
 @media (min-width:768px) and (max-width:1023px) {
@@ -8714,6 +8776,11 @@ body {
     -ms-grid-columns: (minmax(0,1fr))[2];
         grid-template-columns: repeat(2,minmax(0,1fr));
     gap: 28px 16px
+  }
+  .category--5-tiles .category__list {
+    -ms-grid-columns: (minmax(0,1fr))[3];
+        grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 12px
   }
   .collections--other .collections__list {
     display: -ms-grid;
@@ -8728,6 +8795,7 @@ body {
   }
 }
 @media (max-width:767px) {
+  .category--5-tiles .category__list,
   .category__list {
     -ms-grid-columns: minmax(0,1fr);
         grid-template-columns: minmax(0,1fr);

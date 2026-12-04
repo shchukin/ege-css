@@ -28,11 +28,11 @@
             }
 
             const slider = new Swiper(swiperEl, {
-                slidesPerView: 4,
-                slidesPerGroup: 1,
+                slidesPerView: 5,
+                slidesPerGroup: 5,
                 autoHeight: false,
                 speed: 600,
-                spaceBetween: parseInt(containerPaddingStyle, 10) || 20,
+                spaceBetween: 16,
                 navigation: {
                     prevEl: prevBtn,
                     nextEl: nextBtn,
@@ -46,29 +46,33 @@
                     0: {
                         slidesPerView: 1,
                         slidesPerGroup: 1,
+                        spaceBetween: parseInt(containerPaddingStyle, 10) || 20,
                         pagination: {
                             type: 'fraction',
                         },
                     },
                     768: {
-                        slidesPerView: 2,
-                        slidesPerGroup: 2,
+                        slidesPerView: 3,
+                        slidesPerGroup: 3,
+                        spaceBetween: 16,
                         pagination: {
                             type: 'bullets',
                             clickable: true,
                         },
                     },
                     1024: {
-                        slidesPerView: 3,
-                        slidesPerGroup: 3,
+                        slidesPerView: 4,
+                        slidesPerGroup: 4,
+                        spaceBetween: 16,
                         pagination: {
                             type: 'bullets',
                             clickable: true,
                         },
                     },
                     1340: {
-                        slidesPerView: 4,
-                        slidesPerGroup: 4,
+                        slidesPerView: 5,
+                        slidesPerGroup: 5,
+                        spaceBetween: 12,
                         pagination: {
                             type: 'bullets',
                             clickable: true,
