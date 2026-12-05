@@ -2,6 +2,37 @@
     aspect-ratio: 3 / 4;
 }
 
+@media (min-width: 768px) and (max-width: 1339px) {
+
+    .product .product__body {
+        padding: 20px 12px 26px;
+        min-height: 0;
+    }
+        .product .product__title {
+            margin-top: 8px;
+            font-size: 17px;
+            line-height: 22px;
+        }
+            .product .product__link {
+                padding: 0;
+            }
+
+        .product .product__price {
+            margin-top: 12px;
+            font-size: 15px;
+            line-height: 20px;
+        }
+
+        .product .product__operations {
+            padding-top: 16px;
+        }
+            .product .product__operations .button_size_smaller {
+                padding: 10px 22px;
+                font-size: 13px;
+                line-height: 16px;
+            }
+}
+
 @media (min-width: 768px) {
 
     .product--smaller {
@@ -13,8 +44,8 @@
         }
             .product--smaller .product__title {
                 margin-top: 8px;
-                font-size: 16px;
-                line-height: 20px;
+                font-size: 17px;
+                line-height: 22px;
             }
                 .product--smaller .product__link {
                     padding: 0;

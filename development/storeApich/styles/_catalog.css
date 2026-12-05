@@ -14,11 +14,3 @@
         .catalog__showcase:first-child {
             margin-top: 0;
         }
-
-.catalog--5-tiles .catalog__showcase {
-    margin-top: 52px;
-}
-
-.catalog--5-tiles .catalog__showcase:first-child {
-    margin-top: 0;
-}
