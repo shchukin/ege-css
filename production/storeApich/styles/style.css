@@ -7478,6 +7478,33 @@ div.pswp__img--placeholder {
 .product__image {
   aspect-ratio: 3/4
 }
+@media (min-width:768px) and (max-width:1339px) {
+  .product .product__body {
+    padding: 20px 12px 26px;
+    min-height: 0
+  }
+  .product .product__title {
+    margin-top: 8px;
+    font-size: 17px;
+    line-height: 22px
+  }
+  .product .product__link {
+    padding: 0
+  }
+  .product .product__price {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 20px
+  }
+  .product .product__operations {
+    padding-top: 16px
+  }
+  .product .product__operations .button_size_smaller {
+    padding: 10px 22px;
+    font-size: 13px;
+    line-height: 16px
+  }
+}
 @media (min-width:768px) {
   .product--smaller .product__body {
     padding: 20px 12px 26px;
@@ -7485,8 +7512,8 @@ div.pswp__img--placeholder {
   }
   .product--smaller .product__title {
     margin-top: 8px;
-    font-size: 16px;
-    line-height: 20px
+    font-size: 17px;
+    line-height: 22px
   }
   .product--smaller .product__link {
     padding: 0
@@ -8578,12 +8605,6 @@ body {
 .catalog__showcase:first-child {
   margin-top: 0
 }
-.catalog--5-tiles .catalog__showcase {
-  margin-top: 52px
-}
-.catalog--5-tiles .catalog__showcase:first-child {
-  margin-top: 0
-}
 .catalog-category__heading {
   margin-top: 0;
   margin-bottom: 0;
@@ -8604,11 +8625,6 @@ body {
   gap: 12px 24px;
   margin-top: 30px;
   margin-top: calc(var(--landing-heading-gap) - 12px)
-}
-.catalog-category--5-tiles .catalog-category__body {
-  -ms-grid-columns: calc((100% - 48px)/ 5) minmax(0,1fr);
-      grid-template-columns: calc((100% - 48px)/ 5) minmax(0,1fr);
-  gap: 12px
 }
 .catalog-category__banner {
   display: block;
@@ -8707,11 +8723,6 @@ body {
   .catalog-category__body {
     gap: 16px
   }
-  .catalog-category--5-tiles .catalog-category__body {
-    -ms-grid-columns: calc((100% - 36px)/ 4) minmax(0,1fr);
-        grid-template-columns: calc((100% - 36px)/ 4) minmax(0,1fr);
-    gap: 12px
-  }
 }
 @media (min-width:768px) and (max-width:1023px) {
   .catalog-category__body {
@@ -8719,18 +8730,12 @@ body {
         grid-template-columns: minmax(0,1fr) minmax(0,2fr);
     gap: 16px
   }
-  .catalog-category--5-tiles .catalog-category__body {
-    -ms-grid-columns: calc((100% - 24px)/ 3) minmax(0,1fr);
-        grid-template-columns: calc((100% - 24px)/ 3) minmax(0,1fr);
-    gap: 12px
-  }
   .catalog-category__banner {
     -ms-flex-preferred-size: auto;
         flex-basis: auto
   }
 }
 @media (max-width:767px) {
-  .catalog-category--5-tiles .catalog-category__body,
   .catalog-category__body {
     -ms-grid-columns: minmax(0,1fr);
         grid-template-columns: minmax(0,1fr);
@@ -8754,21 +8759,11 @@ body {
   margin-top: 30px;
   margin-top: calc(var(--landing-heading-gap) - 12px)
 }
-.category--5-tiles .category__list {
-  -ms-grid-columns: (minmax(0,1fr))[5];
-      grid-template-columns: repeat(5,minmax(0,1fr));
-  gap: 12px
-}
 @media (min-width:1024px) and (max-width:1339px) {
   .category__list {
     -ms-grid-columns: (minmax(0,1fr))[3];
         grid-template-columns: repeat(3,minmax(0,1fr));
     gap: 32px 16px
-  }
-  .category--5-tiles .category__list {
-    -ms-grid-columns: (minmax(0,1fr))[4];
-        grid-template-columns: repeat(4,minmax(0,1fr));
-    gap: 12px
   }
 }
 @media (min-width:768px) and (max-width:1023px) {
@@ -8776,11 +8771,6 @@ body {
     -ms-grid-columns: (minmax(0,1fr))[2];
         grid-template-columns: repeat(2,minmax(0,1fr));
     gap: 28px 16px
-  }
-  .category--5-tiles .category__list {
-    -ms-grid-columns: (minmax(0,1fr))[3];
-        grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 12px
   }
   .collections--other .collections__list {
     display: -ms-grid;
@@ -8795,7 +8785,6 @@ body {
   }
 }
 @media (max-width:767px) {
-  .category--5-tiles .category__list,
   .category__list {
     -ms-grid-columns: minmax(0,1fr);
         grid-template-columns: minmax(0,1fr);
@@ -9315,6 +9304,9 @@ body {
 .related-products {
   margin-top: 56px
 }
+.related-products {
+  margin-top: 40px
+}
 .related-products__heading {
   margin-top: 0;
   margin-bottom: 0;
@@ -9399,6 +9391,9 @@ body {
 @media (min-width:1024px) {
   .related-products {
     margin-top: 72px
+  }
+  .related-products {
+    margin-top: 48px
   }
   .related-products__body {
     margin-top: 32px
