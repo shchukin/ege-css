@@ -135,6 +135,11 @@
                     border-radius: 50%;
                 }
 
+                .alt-gallery__main-swiper:not(.swiper-vertical) > .swiper-wrapper > .swiper-slide > .alt-gallery__fs {
+                    flex: none;
+                    width: 40px;
+                }
+
 
 .alt-gallery__control {
     display: none;
