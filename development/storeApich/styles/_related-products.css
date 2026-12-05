@@ -2,6 +2,9 @@
     margin-top: 56px;
 }
 
+.related-products {
+    margin-top: 40px;
+}
     .related-products__heading {
         margin-top: 0;
         margin-bottom: 0;
@@ -95,6 +98,10 @@
 
     .related-products {
         margin-top: 72px;
+    }
+
+    .related-products {
+        margin-top: 48px;
     }
 
         .related-products__body {
