@@ -3904,12 +3904,23 @@ a.slider__slide:hover .slider__image {
   width: 100%
 }
 .swiper-wrapper {
-  -ms-flex-align: stretch;
-      align-items: stretch;
   transition-timing-function: cubic-bezier(.22,1,.36,1)!important
 }
-.swiper-slide {
-  height: auto
+.swiper:not(.swiper-autoheight):not(.swiper-vertical) > .swiper-wrapper {
+  -ms-flex-align: stretch;
+      align-items: stretch
+}
+.swiper:not(.swiper-autoheight):not(.swiper-vertical) > .swiper-wrapper > .swiper-slide {
+  height: auto;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-direction: column;
+      flex-direction: column
+}
+.swiper:not(.swiper-autoheight):not(.swiper-vertical) > .swiper-wrapper > .swiper-slide > * {
+  -ms-flex: 1 1 auto;
+      flex: 1 1 auto;
+  width: 100%
 }
 .swiper-footer {
   margin-top: 8px;

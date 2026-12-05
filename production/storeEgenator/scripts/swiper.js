@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     new Swiper('.swiper--info', {
         slidesPerView: 1,
         slidesPerGroup: 1,
-        autoHeight: true,
+        autoHeight: false,
         spaceBetween: 0,
         effect: "fade",
         loop: true,
@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
         new Swiper('.swiper--gallery', {
             slidesPerView: 1,
             slidesPerGroup: 1,
-            autoHeight: true,
+            autoHeight: false,
             spaceBetween: parseInt(containerPaddingStyle, 10) || 20,
             speed: 1000,
             navigation: {
@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     new Swiper('.swiper--main', {
         slidesPerView: 1,
         slidesPerGroup: 1,
-        autoHeight: true,
+        autoHeight: false,
         spaceBetween: parseInt(containerPaddingStyle, 10) || 20,
         loop: true,
         speed: 1000,
@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const bestSellersSlider = new Swiper('.swiper--best-sellers', {
         slidesPerView: 3,
         slidesPerGroup: 3,
-        autoHeight: true,
+        autoHeight: false,
         speed: 1000,
         spaceBetween: parseInt(containerPaddingStyle, 10) || 20,
         navigation: {
@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
     /* Слайдер "summary" для новинок и рекомендаций */
 
     new Swiper('.swiper--summary', {
-        autoHeight: true,
+        autoHeight: false,
         speed: 1000,
         spaceBetween: parseInt(containerPaddingStyle, 10) || 20,
         navigation: {
@@ -176,7 +176,6 @@ document.addEventListener('DOMContentLoaded', () => {
             768: {
                 slidesPerView: 2,
                 slidesPerGroup: 2,
-                autoHeight: false,
                 pagination: {
                     type: 'bullets',
                     clickable: true,
@@ -189,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
     /* Слайдер "summary" для новинок и рекомендаций */
 
     new Swiper('.swiper--blog', {
-        autoHeight: true,
+        autoHeight: false,
         speed: 1000,
         spaceBetween: parseInt(containerPaddingStyle, 10) || 20,
         navigation: {
